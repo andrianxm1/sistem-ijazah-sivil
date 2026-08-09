@@ -1,0 +1,8 @@
+vendor
+node_modules
+npm-debug.log
+yarn-error.log
+.git
+.phpunit.result.cache
+docker-compose.yml
+Dockerfile
